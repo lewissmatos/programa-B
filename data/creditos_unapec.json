@@ -1,0 +1,141 @@
+{
+  "creditos": [
+    {
+      "id": 1,
+      "estudiante": {
+        "matricula_unapec": "A00114294",
+        "cedula": "40200100101"
+      },
+      "programa": {
+        "codigo": "ISO",
+        "nombre": "Ingeniería de Software"
+      },
+      "info_credito": {
+        "monto_aprobado": 300000,
+        "saldo_actual": 38000,
+        "tasa_interes": 0.08,
+        "fecha_inicio_pago": "2025-05-03T00:00:00",
+        "cantidad_meses": 48
+      },
+      "estado": true
+    },
+    {
+      "id": 2,
+      "estudiante": {
+        "matricula_unapec": "A00114294",
+        "cedula": "40200100101"
+      },
+      "programa": {
+        "codigo": "ISO",
+        "nombre": "Ingeniería de Software"
+      },
+      "info_credito": {
+        "monto_aprobado": 300000,
+        "saldo_actual": 38000,
+        "tasa_interes": 0.08,
+        "fecha_inicio_pago": "2025-05-03T00:00:00",
+        "cantidad_meses": 48
+      },
+      "estado": true
+    },
+    {
+      "id": 3,
+      "estudiante": {
+        "matricula_unapec": "A00114294",
+        "cedula": "40200100101"
+      },
+      "programa": {
+        "codigo": "ISO",
+        "nombre": "Ingeniería de Software"
+      },
+      "info_credito": {
+        "monto_aprobado": 250000,
+        "saldo_actual": 125000,
+        "tasa_interes": 0.09,
+        "fecha_inicio_pago": "2025-06-01T00:00:00",
+        "cantidad_meses": 36
+      },
+      "estado": true
+    },
+    {
+      "id": 4,
+      "estudiante": {
+        "matricula_unapec": "A00115325",
+        "cedula": "40200200202"
+      },
+      "programa": {
+        "codigo": "ADM",
+        "nombre": "Administración de Empresas"
+      },
+      "info_credito": {
+        "monto_aprobado": 400000,
+        "saldo_actual": 200000,
+        "tasa_interes": 0.075,
+        "fecha_inicio_pago": "2025-04-15T00:00:00",
+        "cantidad_meses": 60
+      },
+      "estado": true
+    },
+    {
+      "id": 5,
+      "estudiante": {
+        "matricula_unapec": "A00116456",
+        "cedula": "40200300303"
+      },
+      "programa": {
+        "codigo": "CON",
+        "nombre": "Contabilidad"
+      },
+      "info_credito": {
+        "monto_aprobado": 150000,
+        "saldo_actual": 50000,
+        "tasa_interes": 0.1,
+        "fecha_inicio_pago": "2025-07-10T00:00:00",
+        "cantidad_meses": 24
+      },
+      "estado": false
+    },
+    {
+      "id": 6,
+      "estudiante": {
+        "matricula_unapec": "A00117567",
+        "cedula": "40200400404"
+      },
+      "programa": {
+        "codigo": "MER",
+        "nombre": "Mercadotecnia"
+      },
+      "info_credito": {
+        "monto_aprobado": 500000,
+        "saldo_actual": 450000,
+        "tasa_interes": 0.07,
+        "fecha_inicio_pago": "2025-03-20T00:00:00",
+        "cantidad_meses": 72
+      },
+      "estado": true
+    },
+    {
+      "id": 7,
+      "estudiante": {
+        "matricula_unapec": "A00118678",
+        "cedula": "40200500505"
+      },
+      "programa": {
+        "codigo": "NIN",
+        "nombre": "Negocios Internacionales"
+      },
+      "info_credito": {
+        "monto_aprobado": 275000,
+        "saldo_actual": 137500,
+        "tasa_interes": 0.0825,
+        "fecha_inicio_pago": "2025-08-05T00:00:00",
+        "cantidad_meses": 48
+      },
+      "estado": true
+    }
+  ],
+  "meta": {
+    "total_registros": 7,
+    "total_aprobado": 2175000
+  }
+}

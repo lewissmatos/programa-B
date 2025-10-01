@@ -1,0 +1,21 @@
+CREATE TABLE estudiantes (
+    matricula_unapec VARCHAR(20) PRIMARY KEY,
+    cedula           VARCHAR(20) NOT NULL UNIQUE
+);
+
+CREATE TABLE programas (
+    codigo  VARCHAR(10) PRIMARY KEY,
+    nombre  VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE creditos (
+    id                SERIAL PRIMARY KEY,
+    matricula_estudiante     VARCHAR(20) NOT NULL REFERENCES estudiantes(matricula_unapec) ON DELETE CASCADE,
+    codigo_programa       VARCHAR(10) NOT NULL REFERENCES programas(codigo) ON DELETE CASCADE,
+    monto_aprobado    NUMERIC(12,2) NOT NULL,
+    saldo_actual      NUMERIC(12,2) NOT NULL,
+    tasa_interes      NUMERIC(5,4) NOT NULL,
+    fecha_inicio_pago DATE NOT NULL,
+    cantidad_meses    INT NOT NULL,
+    estado            BOOLEAN NOT NULL DEFAULT TRUE
+);
